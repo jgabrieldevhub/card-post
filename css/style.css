@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Roboto" , sans-serif;
+    background: antiquewhite;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.card{
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0px 2px 23px #26395338;
+    width: 400px;    
+}
+
+.top-card > div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.top-card img{
+    margin-top: 28px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.title{
+    color: #78465d;
+    margin-top: 24px;
+}
+
+.second-text{
+    color: #5b3457;;
+}
+
+.media-card{
+    background: url(https://a.storyblok.com/f/178900/1444x2048/a5ee01b60d/the-quintessential-quintuplets-special-visual.jpeg) center/cover;
+    height: 340px;
+    width: 100%;
+}
+
+.top-card{
+    padding: 20px;
+    padding-top: 0px;
+}
+
+.bottom-card{
+    padding: 20px;
+}
+
+.bottom-text{
+    color: #765f76;
+    font-size: 14px;
+}
+
+.action-card{
+    display: flex;
+    justify-content: space-between;
+}
+
+.actions{
+    background: none;
+    border: none;
+    color: purple;
+    cursor: pointer;
+    margin-top: 14px;
+}
+
+.actions:hover{
+    color: rgb(99, 2, 99);
+}
+
+.active-icons{
+    display: flex;
+    gap: 6px;
+}
+
+.icons{
+    width: 15px;
+    height: 15px;
+    margin-top: 14px;
+}
+
+.numbers{
+    margin-top: 13px;
+    font-size: 14px;
+    color: #5b3457;
+}
