@@ -79,6 +79,7 @@ body{
 
 .actions:hover{
     color: rgb(99, 2, 99);
+    transition: 0,4s;
 }
 
 .active-icons{
@@ -96,4 +97,5 @@ body{
     margin-top: 13px;
     font-size: 14px;
     color: #5b3457;
+
 }
